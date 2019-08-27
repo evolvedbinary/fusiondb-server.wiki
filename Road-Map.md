@@ -6,7 +6,7 @@ Here we detail planned features and bug-fixes for upcoming FusionDB Server relea
 **ETA: 2019-08-29**
 * Updated for eXist-db 5.0.0 final.
 * Updated for RocksDB 6.2.2.
-* Fix RPM and DEB package permissions issues.
+* Fix RPM and DEB package permission issues.
 * Fix Systemd startup on Linux/Unix.
 
 
