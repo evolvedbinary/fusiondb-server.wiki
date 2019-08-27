@@ -19,5 +19,5 @@ Here we detail planned features and bug-fixes for upcoming FusionDB Server relea
 
 ## Alpha 4
 **ETA: 2019-10-29**
-* Development of Performance Benchmarks, with historical graphing, which are trigger on Git Commit.
+* Development of Performance Benchmarks, with historical graphing, which are triggered on Git Commit.
 * Performance tuning.
