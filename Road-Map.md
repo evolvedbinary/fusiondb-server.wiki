@@ -18,7 +18,9 @@ Here we detail planned features and bug-fixes for upcoming FusionDB Server relea
 ---
 ## Alpha 2
 **Released: 2019-09-01**
+
 ETA: 2019-08-29
+
 * Updated for eXist-db 5.0.0 final.
 * Updated for RocksDB 6.2.2.
 * Fix RPM and DEB package permission issues.
